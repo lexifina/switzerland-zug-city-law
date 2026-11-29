@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T08:37:17Z",
+ "generated": "2026-11-29T07:01:13Z",
  "latest": {
   "lexwork-zug-city|switzerland/zug/zug/acts": {
-   "attempt": 3,
+   "attempt": 1,
    "audit": {
     "examples": [],
     "match_neither": 0,
@@ -23,14 +23,14 @@
     "repo": 80,
     "source_in_scope": 80
    },
-   "check_id": "ch-lexwork-zug-city-20261128T083040Z",
+   "check_id": "ch-lexwork-zug-city-20261129T065426Z",
    "commits": null,
    "corpus": "switzerland/zug/zug/acts",
    "error": null,
-   "finished": "2026-11-28T08:31:35Z",
+   "finished": "2026-11-29T06:55:15Z",
    "flags": [
     {
-     "detail": "2 of 33 texts differ from the source",
+     "detail": "3 of 26 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 51,
+   "requests": 45,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "197 entries, 197 in force (zug.tlex.ch)",
    "source": "lexwork-zug-city",
-   "started": "2026-11-28T08:30:40Z",
+   "started": "2026-11-29T06:54:26Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,6 +67,7 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "7.7.1-1 (7-7-1-1): 2021-03-01",
      "1.6.1-1 (1-6-1-1-go-stadtrat): 2024-01-01, 2025-01-01",
      "1.6.2-1 (1-6-2-1-delegationsverordnung): 2024-01-01"
     ],
@@ -76,8 +77,8 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 14,
-    "versions_checked": 33,
-    "versions_differ": 2
+    "versions_checked": 26,
+    "versions_differ": 3
    }
   }
  },
