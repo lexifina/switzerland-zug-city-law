@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:01:13Z",
+ "generated": "2026-11-30T07:07:01Z",
  "latest": {
   "lexwork-zug-city|switzerland/zug/zug/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 14,
+    "checked": 15,
     "current": 80,
     "gone": 0,
     "held": 80,
@@ -23,26 +23,26 @@
     "repo": 80,
     "source_in_scope": 80
    },
-   "check_id": "ch-lexwork-zug-city-20261129T065426Z",
+   "check_id": "ch-lexwork-zug-city-20261130T070024Z",
    "commits": null,
    "corpus": "switzerland/zug/zug/acts",
    "error": null,
-   "finished": "2026-11-29T06:55:15Z",
+   "finished": "2026-11-30T07:01:07Z",
    "flags": [
     {
-     "detail": "3 of 26 texts differ from the source",
+     "detail": "3 of 28 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 113,
-   "note": "zug.tlex.ch: index of 197 acts (197 in force); held 80; 0 in force and in scope not held yet, 4 out of scope (land-use plans, concessions, directives, forms: as the builder), 113 published only as PDF; 14 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "gap": 114,
+   "note": "zug.tlex.ch: index of 197 acts (197 in force); held 80; 0 in force and in scope not held yet, 4 out of scope (land-use plans, concessions, directives, forms: as the builder), 113 published only as PDF; 15 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 45,
+   "requests": 39,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,13 +52,13 @@
    },
    "snapshot": "197 entries, 197 in force (zug.tlex.ch)",
    "source": "lexwork-zug-city",
-   "started": "2026-11-29T06:54:26Z",
+   "started": "2026-11-30T07:00:24Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
-    "nothing_new": 2,
+    "nothing_new": 3,
     "parts": [],
     "pdf_only": 0,
     "re_read": 0,
@@ -72,12 +72,12 @@
      "1.6.2-1 (1-6-2-1-delegationsverordnung): 2024-01-01"
     ],
     "held": 80,
-    "method": "each act compared this check (14 of 80: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from zug.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (15 of 80: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from zug.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 14,
-    "versions_checked": 26,
+    "swept": 15,
+    "versions_checked": 28,
     "versions_differ": 3
    }
   }
