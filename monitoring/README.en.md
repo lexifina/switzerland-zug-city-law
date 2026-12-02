@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Zug only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-01 06:59 UTC, Zug: systematic collection (zug.tlex.ch): 21 addresses read; 0 added, 0 changed, 0 removed; no change; 113 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-02 06:32 UTC, Zug: systematic collection (zug.tlex.ch): 23 addresses read; 0 added, 0 changed, 0 removed; no change; 113 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Zug: systematic collection (zug.tlex.ch)](https://zug.tlex.ch/) | `<act>/` | daily | 2026-12-01 06:59 UTC | no change | watched |
+| [Zug: systematic collection (zug.tlex.ch)](https://zug.tlex.ch/) | `<act>/` | daily | 2026-12-02 06:32 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 06:31](checks/2026-12.md#ch-lexwork-zug-city-20261202t063137z) | lexwork-zug-city | 23 | 0 | 0 | 0 | 113 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:58](checks/2026-12.md#ch-lexwork-zug-city-20261201t065833z) | lexwork-zug-city | 21 | 0 | 0 | 0 | 113 (0) | no change `verify-differ` | — |
 | [2026-11-30 07:00](checks/2026-11.md#ch-lexwork-zug-city-20261130t070024z) | lexwork-zug-city | 39 | 0 | 0 | 0 | 114 (0) | no change `verify-differ` | — |
 | [2026-11-29 06:54](checks/2026-11.md#ch-lexwork-zug-city-20261129t065426z) | lexwork-zug-city | 45 | 0 | 0 | 0 | 113 (0) | no change `verify-differ` | — |
