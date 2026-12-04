@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:27:58Z",
+ "generated": "2026-12-04T06:32:09Z",
  "latest": {
   "lexwork-zug-city|switzerland/zug/zug/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 80,
     "source_in_scope": 80
    },
-   "check_id": "ch-lexwork-zug-city-20261203T062145Z",
+   "check_id": "ch-lexwork-zug-city-20261204T062524Z",
    "commits": null,
    "corpus": "switzerland/zug/zug/acts",
    "error": null,
-   "finished": "2026-12-03T06:22:14Z",
+   "finished": "2026-12-04T06:26:28Z",
    "flags": [
     {
-     "detail": "3 of 29 texts differ from the source",
+     "detail": "3 of 31 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "197 entries, 197 in force (zug.tlex.ch)",
    "source": "lexwork-zug-city",
-   "started": "2026-12-03T06:21:45Z",
+   "started": "2026-12-04T06:25:24Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -77,7 +77,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 15,
-    "versions_checked": 29,
+    "versions_checked": 31,
     "versions_differ": 3
    }
   }
