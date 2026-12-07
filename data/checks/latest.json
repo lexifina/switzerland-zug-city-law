@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:35:04Z",
+ "generated": "2026-12-07T06:30:55Z",
  "latest": {
   "lexwork-zug-city|switzerland/zug/zug/acts": {
    "attempt": 1,
@@ -23,18 +23,18 @@
     "repo": 80,
     "source_in_scope": 80
    },
-   "check_id": "ch-lexwork-zug-city-20261206T062920Z",
+   "check_id": "ch-lexwork-zug-city-20261207T062350Z",
    "commits": null,
    "corpus": "switzerland/zug/zug/acts",
    "error": null,
-   "finished": "2026-12-06T06:29:48Z",
+   "finished": "2026-12-07T06:24:18Z",
    "flags": [
     {
      "detail": "3 of 27 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 113,
+   "gap": 114,
    "note": "zug.tlex.ch: index of 197 acts (197 in force); held 80; 0 in force and in scope not held yet, 4 out of scope (land-use plans, concessions, directives, forms: as the builder), 113 published only as PDF; 14 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "197 entries, 197 in force (zug.tlex.ch)",
    "source": "lexwork-zug-city",
-   "started": "2026-12-06T06:29:20Z",
+   "started": "2026-12-07T06:23:50Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,8 +67,8 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
-     "7.7.1-1 (7-7-1-1): 2021-03-01",
      "1.6.1-1 (1-6-1-1-go-stadtrat): 2024-01-01, 2025-01-01",
+     "7.7.1-1 (7-7-1-1): 2021-03-01",
      "1.6.2-1 (1-6-2-1-delegationsverordnung): 2024-01-01"
     ],
     "held": 80,
