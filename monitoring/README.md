@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Zug: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:51 UTC, Zug: Systematische Sammlung (zug.tlex.ch): 23 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 113 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-11 15:07 UTC, Zug: Systematische Sammlung (zug.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Zug: Systematische Sammlung (zug.tlex.ch)](https://zug.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:51 UTC | keine Änderung | beobachtet |
+| [Zug: Systematische Sammlung (zug.tlex.ch)](https://zug.tlex.ch/) | `<act>/` | täglich | 2026-12-10 00:51 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:07](checks/2026-12.md#ch-lexwork-zug-city-20261211t150714z) | lexwork-zug-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-zug-city-20261211t140731z) | lexwork-zug-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-zug-city-20261211t130739z) | lexwork-zug-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:08](checks/2026-12.md#ch-lexwork-zug-city-20261211t120823z) | lexwork-zug-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:22](checks/2026-12.md#ch-lexwork-zug-city-20261211t112218z) | lexwork-zug-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:07](checks/2026-12.md#ch-lexwork-zug-city-20261211t100720z) | lexwork-zug-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:07](checks/2026-12.md#ch-lexwork-zug-city-20261211t090719z) | lexwork-zug-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:30](checks/2026-12.md#ch-lexwork-zug-city-20261211t053006z) | lexwork-zug-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:51](checks/2026-12.md#ch-lexwork-zug-city-20261210t005114z) | lexwork-zug-city | 23 | 0 | 0 | 0 | 113 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-09 16:20](checks/2026-12.md#ch-lexwork-zug-city-20261209t162002z) | lexwork-zug-city | 23 | 0 | 0 | 0 | 113 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-08 06:28](checks/2026-12.md#ch-lexwork-zug-city-20261208t062839z) | lexwork-zug-city | 22 | 0 | 0 | 0 | 113 (0) | keine Änderung `verify-differ` | — |
