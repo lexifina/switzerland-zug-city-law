@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-26T21:29:22Z",
+ "generated": "2026-12-29T15:11:25Z",
  "latest": {
   "lexwork-zug-city|switzerland/zug/zug/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-zug-city-20261226T212535Z",
+   "check_id": "ch-lexwork-zug-city-20261229T150738Z",
    "commits": null,
    "corpus": "switzerland/zug/zug/acts",
    "error": "RuntimeError: switzerland-zug-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-26T21:25:38Z",
+   "finished": "2026-12-29T15:07:40Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-zug-city",
-   "started": "2026-12-26T21:25:35Z",
+   "started": "2026-12-29T15:07:38Z",
    "unexplained": 0,
    "verify": null
   }
